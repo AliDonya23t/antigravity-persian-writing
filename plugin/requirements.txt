@@ -1,0 +1,7 @@
+# Required for Markdown -> DOCX/PDF middleware (md_to_docs.py)
+python-docx>=1.1.0
+pymupdf>=1.24.0
+PyYAML>=6.0
+
+# Optional on Windows for Microsoft Word COM PDF export (falls back to Edge headless without it)
+# pywin32>=306

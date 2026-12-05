@@ -1,0 +1,13 @@
+{
+  "name": "persian-writing",
+  "displayName": "Persian Writing",
+  "version": "1.5.0",
+  "description": "Natural, human-sounding Persian (Farsi) writing, orthography linting, and low-token RTL Word (.docx) and PDF (.pdf) generation.",
+  "logo": "assets/logo.svg",
+  "disabled": true,
+  "suggestedPrompts": [
+    "این متن فارسی را طبیعی، روان و بدون خطای املایی و نیم‌فاصله ویرایش کن",
+    "از این فایل مارک‌داون یک گزارش رسمی فارسی به فرمت Word و PDF بساز",
+    "برای صفحه محصول ما یک متن فارسی سئو شده و حرفه‌ای بنویس"
+  ]
+}

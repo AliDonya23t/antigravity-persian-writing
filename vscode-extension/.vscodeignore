@@ -1,0 +1,7 @@
+.vscode/**
+.vscode-test/**
+**/__pycache__/**
+**/*.pyc
+*.vsix
+.DS_Store
+Thumbs.db

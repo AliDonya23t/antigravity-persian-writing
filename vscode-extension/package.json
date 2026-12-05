@@ -1,0 +1,67 @@
+{
+  "name": "antigravity-persian-writing",
+  "displayName": "Persian Writing (Antigravity Skill Toggle)",
+  "description": "One-click Status Bar toggle to enable or disable the persian-writing skill per project with zero token usage when off.",
+  "version": "1.5.0",
+  "publisher": "persian-writing",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "antigravity",
+    "persian",
+    "farsi",
+    "skill",
+    "rtl",
+    "docx",
+    "pdf"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "persianWriting.toggle",
+        "title": "Persian Writing: Toggle in Current Project"
+      },
+      {
+        "command": "persianWriting.enable",
+        "title": "Persian Writing: Enable in Current Project"
+      },
+      {
+        "command": "persianWriting.disable",
+        "title": "Persian Writing: Disable in Current Project"
+      },
+      {
+        "command": "persianWriting.menu",
+        "title": "Persian Writing: Open Menu / Setup Status"
+      },
+      {
+        "command": "persianWriting.checkDeps",
+        "title": "Persian Writing: Check Python Dependencies"
+      }
+    ],
+    "configuration": {
+      "title": "Persian Writing",
+      "properties": {
+        "persianWriting.autoCleanupEmptyDirs": {
+          "type": "boolean",
+          "default": true,
+          "description": "Remove empty .agents/skills and .agents directories when disabling the skill if no other customizations remain."
+        },
+        "persianWriting.showNotifications": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a notification when enabling or disabling the Persian Writing skill."
+        }
+      }
+    }
+  }
+}

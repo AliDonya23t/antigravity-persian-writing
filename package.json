@@ -1,0 +1,36 @@
+{
+  "name": "antigravity-persian-writing",
+  "version": "1.5.0",
+  "description": "Shareable Persian Writing Antigravity plugin & IDE extension with On/Off toggle and zero token overhead when disabled.",
+  "type": "module",
+  "main": "./bin/index.js",
+  "bin": {
+    "antigravity-persian-writing": "./bin/index.js"
+  },
+  "scripts": {
+    "build": "node ./scripts/build-vsix.mjs",
+    "test": "node --test"
+  },
+  "files": [
+    "bin",
+    "plugin",
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "antigravity",
+    "persian",
+    "farsi",
+    "skill",
+    "plugin",
+    "rtl",
+    "docx",
+    "pdf",
+    "vscode"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
